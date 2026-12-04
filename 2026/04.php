@@ -1,8 +1,8 @@
 <?php
 /**
  * Day 04: Perilous Pier
- * Part 1: 0.00689 Seconds (57m12s - 3049th < x )
- * Part 2: 0.01445 Seconds (61m03s - 2254th < x < 2720th)
+ * Part 1: 0.00689 Seconds (57m10s - 3049th < x )
+ * Part 2: 0.01445 Seconds (61m07s - 2254th < x < 2720th)
  */
 
 // The usual

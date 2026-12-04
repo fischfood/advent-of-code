@@ -1,8 +1,8 @@
 <?php
 /**
  * Day 01: Dusty Shed
- * Part 1: 0.00012 Seconds (3m00s)
- * Part 2: 0.00012 Seconds (3m32s - 38th < x < 834th)
+ * Part 1: 0.00012 Seconds (2m57s)
+ * Part 2: 0.00012 Seconds (3m29s - 38th < x < 834th)
  */
 
 // The usual

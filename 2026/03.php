@@ -1,8 +1,8 @@
 <?php
 /**
  * Day 03: Foggy Forest
- * Part 1: 0.03195 Seconds (14m57s - 1323rd < x )
- * Part 2: 0.05814 Seconds (26m10s - 888th < x < 1222nd)
+ * Part 1: 0.03195 Seconds (14m15s - 1323rd < x )
+ * Part 2: 0.05814 Seconds (26m08s - 888th < x < 1222nd)
  */
 
 // The usual

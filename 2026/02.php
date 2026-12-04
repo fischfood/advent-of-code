@@ -1,8 +1,8 @@
 <?php
 /**
  * Day 02: Fulminating Farmland
- * Part 1: 0.00019 Seconds (29m31s - 3565th < x )
- * Part 2: 0.00010 Seconds (55m55s - 4113rd < x < 4694th)
+ * Part 1: 0.00019 Seconds (29m26s - 3565th < x )
+ * Part 2: 0.00010 Seconds (55m52s - 4113rd < x < 4694th)
  */
 
 // The usual
