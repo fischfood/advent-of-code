@@ -7,7 +7,7 @@
 
 // The usual
 $starttime = microtime( true );
-// $sample = true;
+$sample = true;
 
 if ( isset( $sample ) ) {
 	$data_1 = explode("\n", file_get_contents('data/data-04-sample.txt'));
