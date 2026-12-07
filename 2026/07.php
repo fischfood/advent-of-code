@@ -87,6 +87,20 @@ function part_one( $dataset ) {
 
 	echo implode( ',', $known['SHOVEL'] );
 
+	// Part 2
+
+	/*
+	Notes for later, not doing this tonight, It's 1:04AM and only 721 people have completed part 2, 2285 for Part 1:
+	- Coordinates can have multiple names:
+	-- THHPP is between QHQV and C
+	-- THHPP is between FPH and QHQV
+	--- So C === FPH, and I'm also overwriting keys
+	- ALSO:
+	-- FPH is +105,+186 from ST
+	-- DWFMTG is +105,+186 from ST
+	--- So FPH === DWFMTG
+	*/
+
 }
 
 // Part Two
